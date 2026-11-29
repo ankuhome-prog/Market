@@ -343,10 +343,10 @@
     }
   },
   "ETERNAL": {
-    "totalVisits": 5,
+    "totalVisits": 6,
     "latestVisit": {
-      "date": "27/10/2026",
-      "time": "10:21"
+      "date": "28/11/2026",
+      "time": "21:15"
     }
   },
   "ASIANPAINT": {
@@ -3658,6 +3658,13 @@
     "latestVisit": {
       "date": "13/11/2026",
       "time": "13:18"
+    }
+  },
+  "APARINDS": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "28/11/2026",
+      "time": "21:27"
     }
   }
 }
