@@ -3666,5 +3666,26 @@
       "date": "28/11/2026",
       "time": "21:27"
     }
+  },
+  "CHEMPLASTS": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "01/12/2026",
+      "time": "9:40"
+    }
+  },
+  "SAMBHV": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "01/12/2026",
+      "time": "9:40"
+    }
+  },
+  "ISGEC": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "01/12/2026",
+      "time": "9:42"
+    }
   }
 }
