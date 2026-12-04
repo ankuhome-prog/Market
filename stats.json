@@ -77,10 +77,10 @@
     }
   },
   "ICICIBANK": {
-    "totalVisits": 5,
+    "totalVisits": 6,
     "latestVisit": {
-      "date": "19/11/2026",
-      "time": "18:27"
+      "date": "03/12/2026",
+      "time": "21:34"
     }
   },
   "SBIN": {
@@ -427,10 +427,10 @@
     }
   },
   "COFORGE": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "30/09/2026",
-      "time": "17:59"
+      "date": "03/12/2026",
+      "time": "21:31"
     }
   },
   "BWNMYTI": {
@@ -672,10 +672,10 @@
     }
   },
   "HYUNDAI": {
-    "totalVisits": 3,
+    "totalVisits": 4,
     "latestVisit": {
-      "date": "29/10/2026",
-      "time": "11:36"
+      "date": "03/12/2026",
+      "time": "18:21"
     }
   },
   "TATACAP": {
@@ -1225,10 +1225,10 @@
     }
   },
   "SHAILY": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "26/08/2026",
-      "time": "10:57"
+      "date": "03/12/2026",
+      "time": "21:30"
     }
   },
   "SBCL": {
@@ -3122,10 +3122,10 @@
     }
   },
   "APLAPOLLO": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "02/10/2026",
-      "time": "21:08"
+      "date": "03/12/2026",
+      "time": "12:47"
     }
   },
   "SBICARD": {
@@ -3206,10 +3206,10 @@
     }
   },
   "OBEROIRLTY": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "02/10/2026",
-      "time": "21:09"
+      "date": "03/12/2026",
+      "time": "12:47"
     }
   },
   "FORTIS": {
@@ -3458,10 +3458,10 @@
     }
   },
   "SUPREMEENG": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "20/10/2026",
-      "time": "20:51"
+      "date": "03/12/2026",
+      "time": "19:19"
     }
   },
   "YESBANK": {
@@ -3570,10 +3570,10 @@
     }
   },
   "ICICILIFE": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "01/11/2026",
-      "time": "22:39"
+      "date": "03/12/2026",
+      "time": "12:47"
     }
   },
   "LENSKART": {
@@ -3693,6 +3693,13 @@
     "latestVisit": {
       "date": "03/12/2026",
       "time": "10:36"
+    }
+  },
+  "SHUKRAMED": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "03/12/2026",
+      "time": "18:19"
     }
   }
 }
