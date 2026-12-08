@@ -238,17 +238,17 @@
     }
   },
   "AZAD": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "09/07/2026",
-      "time": "9:42"
+      "date": "08/12/2026",
+      "time": "10:07"
     }
   },
   "PARAS": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "22/10/2026",
-      "time": "21:47"
+      "date": "08/12/2026",
+      "time": "10:08"
     }
   },
   "SPARC": {
@@ -301,10 +301,10 @@
     }
   },
   "INDOTECH": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "01/10/2026",
-      "time": "16:59"
+      "date": "07/12/2026",
+      "time": "18:44"
     }
   },
   "DIXON": {
@@ -392,10 +392,10 @@
     }
   },
   "SONACOMS": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "11/07/2026",
-      "time": "16:22"
+      "date": "08/12/2026",
+      "time": "9:54"
     }
   },
   "ENDURANCE": {
@@ -896,10 +896,10 @@
     }
   },
   "APOLLO": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "17/07/2026",
-      "time": "16:26"
+      "date": "08/12/2026",
+      "time": "10:07"
     }
   },
   "MTARTECH": {
@@ -1197,10 +1197,10 @@
     }
   },
   "ASTRAMICRO": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "30/10/2026",
-      "time": "17:09"
+      "date": "08/12/2026",
+      "time": "10:08"
     }
   },
   "OMNI": {
@@ -1820,17 +1820,17 @@
     }
   },
   "GRSE": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "26/08/2026",
-      "time": "21:34"
+      "date": "08/12/2026",
+      "time": "10:05"
     }
   },
   "KRISHANA": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "29/09/2026",
-      "time": "0:12"
+      "date": "07/12/2026",
+      "time": "13:15"
     }
   },
   "KENNAMET": {
@@ -1981,10 +1981,10 @@
     }
   },
   "HAL": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "18/09/2026",
-      "time": "17:23"
+      "date": "08/12/2026",
+      "time": "10:04"
     }
   },
   "BAJAJFINSV": {
@@ -2723,10 +2723,10 @@
     }
   },
   "UNIMECH": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "27/09/2026",
-      "time": "21:33"
+      "date": "08/12/2026",
+      "time": "10:08"
     }
   },
   "AHCL": {
@@ -2744,10 +2744,10 @@
     }
   },
   "BHAGYANGR": {
-    "totalVisits": 4,
+    "totalVisits": 5,
     "latestVisit": {
-      "date": "12/11/2026",
-      "time": "18:28"
+      "date": "07/12/2026",
+      "time": "14:59"
     }
   },
   "BPLPHARMA": {
@@ -3199,10 +3199,10 @@
     }
   },
   "NATIONALUM": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "02/10/2026",
-      "time": "21:09"
+      "date": "08/12/2026",
+      "time": "9:56"
     }
   },
   "OBEROIRLTY": {
@@ -3472,10 +3472,10 @@
     }
   },
   "MOTHERSON": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "29/10/2026",
-      "time": "11:37"
+      "date": "08/12/2026",
+      "time": "9:49"
     }
   },
   "LTFOODS": {
@@ -3563,10 +3563,10 @@
     }
   },
   "JPL": {
-    "totalVisits": 2,
+    "totalVisits": 5,
     "latestVisit": {
-      "date": "03/11/2026",
-      "time": "12:04"
+      "date": "07/12/2026",
+      "time": "18:16"
     }
   },
   "ICICILIFE": {
@@ -3700,6 +3700,118 @@
     "latestVisit": {
       "date": "03/12/2026",
       "time": "18:19"
+    }
+  },
+  "MAHACOAL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "07/12/2026",
+      "time": "15:54"
+    }
+  },
+  "HEROMOTORS": {
+    "totalVisits": 4,
+    "latestVisit": {
+      "date": "07/12/2026",
+      "time": "16:00"
+    }
+  },
+  "ARTEMISMED": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "07/12/2026",
+      "time": "15:57"
+    }
+  },
+  "GROWW": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "9:51"
+    }
+  },
+  "FLUOROCHEM": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "9:58"
+    }
+  },
+  "KAVDEFENCE": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:02"
+    }
+  },
+  "PREMEXPLN": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:03"
+    }
+  },
+  "NIBE": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:03"
+    }
+  },
+  "TONBO": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:05"
+    }
+  },
+  "BEML": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:06"
+    }
+  },
+  "ZENTEC": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:06"
+    }
+  },
+  "SWANDEF": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:06"
+    }
+  },
+  "DYNAMATECH": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:07"
+    }
+  },
+  "AEQUS": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:07"
+    }
+  },
+  "KRISHNADEF": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:07"
+    }
+  },
+  "CENTUM": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "10:08"
     }
   }
 }
