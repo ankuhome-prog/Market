@@ -35,10 +35,10 @@
     }
   },
   "CUPID": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "03/07/2026",
-      "time": "17:36"
+      "date": "09/12/2026",
+      "time": "11:15"
     }
   },
   "PTCIL": {
@@ -3472,10 +3472,10 @@
     }
   },
   "MOTHERSON": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "08/12/2026",
-      "time": "9:49"
+      "date": "09/12/2026",
+      "time": "11:16"
     }
   },
   "LTFOODS": {
@@ -3812,6 +3812,48 @@
     "latestVisit": {
       "date": "08/12/2026",
       "time": "10:08"
+    }
+  },
+  "AVROIND": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "17:32"
+    }
+  },
+  "ASAHIINDIA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "21:19"
+    }
+  },
+  "BOROLTD": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "08/12/2026",
+      "time": "21:21"
+    }
+  },
+  "ARVIND": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "09/12/2026",
+      "time": "9:18"
+    }
+  },
+  "LINDEINDIA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "09/12/2026",
+      "time": "11:16"
+    }
+  },
+  "ANTHEM": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "09/12/2026",
+      "time": "11:16"
     }
   }
 }
