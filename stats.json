@@ -343,10 +343,10 @@
     }
   },
   "ETERNAL": {
-    "totalVisits": 6,
+    "totalVisits": 7,
     "latestVisit": {
-      "date": "28/11/2026",
-      "time": "21:15"
+      "date": "09/12/2026",
+      "time": "19:06"
     }
   },
   "ASIANPAINT": {
@@ -1190,10 +1190,10 @@
     }
   },
   "KAPSTON": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "03/08/2026",
-      "time": "18:43"
+      "date": "09/12/2026",
+      "time": "18:53"
     }
   },
   "ASTRAMICRO": {
@@ -1547,10 +1547,10 @@
     }
   },
   "SWIGGY": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "14/08/2026",
-      "time": "10:26"
+      "date": "09/12/2026",
+      "time": "19:06"
     }
   },
   "SBIFUNDS": {
@@ -2884,10 +2884,10 @@
     }
   },
   "SHIPROCKET": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "29/09/2026",
-      "time": "20:50"
+      "date": "09/12/2026",
+      "time": "22:09"
     }
   },
   "SANDUMA": {
@@ -3703,10 +3703,10 @@
     }
   },
   "MAHACOAL": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "07/12/2026",
-      "time": "15:54"
+      "date": "09/12/2026",
+      "time": "21:53"
     }
   },
   "HEROMOTORS": {
@@ -3854,6 +3854,20 @@
     "latestVisit": {
       "date": "09/12/2026",
       "time": "11:16"
+    }
+  },
+  "GENUSPOWER": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "09/12/2026",
+      "time": "21:53"
+    }
+  },
+  "CMPDI": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "09/12/2026",
+      "time": "21:53"
     }
   }
 }
