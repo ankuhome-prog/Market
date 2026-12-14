@@ -469,10 +469,10 @@
     }
   },
   "AARTIPHARM": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "13/07/2026",
-      "time": "9:46"
+      "date": "14/12/2026",
+      "time": "8:24"
     }
   },
   "JAIBALAJI": {
@@ -3668,10 +3668,10 @@
     }
   },
   "CHEMPLASTS": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "01/12/2026",
-      "time": "9:40"
+      "date": "14/12/2026",
+      "time": "8:30"
     }
   },
   "SAMBHV": {
@@ -3875,6 +3875,13 @@
     "latestVisit": {
       "date": "10/12/2026",
       "time": "16:38"
+    }
+  },
+  "NITTAGELA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "14/12/2026",
+      "time": "8:33"
     }
   }
 }
