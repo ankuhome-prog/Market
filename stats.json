@@ -1575,10 +1575,10 @@
     }
   },
   "DIVGIITTS": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "17/08/2026",
-      "time": "14:24"
+      "date": "14/12/2026",
+      "time": "17:39"
     }
   },
   "IMPEXFERRO": {
@@ -1589,10 +1589,10 @@
     }
   },
   "CORDELIA": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "21/08/2026",
-      "time": "16:57"
+      "date": "14/12/2026",
+      "time": "17:35"
     }
   },
   "STYLAMIND": {
@@ -2121,10 +2121,10 @@
     }
   },
   "FRACTAL": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "21/09/2026",
-      "time": "17:23"
+      "date": "14/12/2026",
+      "time": "17:34"
     }
   },
   "TVSHLTD": {
@@ -2716,10 +2716,10 @@
     }
   },
   "ICIL": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "27/09/2026",
-      "time": "21:33"
+      "date": "14/12/2026",
+      "time": "17:37"
     }
   },
   "UNIMECH": {
@@ -3882,6 +3882,55 @@
     "latestVisit": {
       "date": "14/12/2026",
       "time": "8:33"
+    }
+  },
+  "RATNAVEER": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "14/12/2026",
+      "time": "13:44"
+    }
+  },
+  "ARMEE": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "14/12/2026",
+      "time": "17:33"
+    }
+  },
+  "AYE": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "14/12/2026",
+      "time": "17:34"
+    }
+  },
+  "SRTL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "14/12/2026",
+      "time": "17:35"
+    }
+  },
+  "STYLEBAAZA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "14/12/2026",
+      "time": "17:36"
+    }
+  },
+  "ESDS": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "14/12/2026",
+      "time": "17:38"
+    }
+  },
+  "STUDDS": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "14/12/2026",
+      "time": "18:31"
     }
   }
 }
