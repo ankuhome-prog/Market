@@ -749,10 +749,10 @@
     }
   },
   "IEX": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "15/07/2026",
-      "time": "9:42"
+      "date": "18/12/2026",
+      "time": "8:08"
     }
   },
   "PATANJALI": {
@@ -1323,10 +1323,10 @@
     }
   },
   "PANACHE": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "10/08/2026",
-      "time": "17:57"
+      "date": "17/12/2026",
+      "time": "17:29"
     }
   },
   "WELINV": {
@@ -2100,10 +2100,10 @@
     }
   },
   "PFOCUS": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "21/09/2026",
-      "time": "15:02"
+      "date": "17/12/2026",
+      "time": "17:29"
     }
   },
   "JINDWORLD": {
@@ -4641,10 +4641,38 @@
     }
   },
   "HLEGLAS": {
+    "totalVisits": 2,
+    "latestVisit": {
+      "date": "18/12/2026",
+      "time": "8:07"
+    }
+  },
+  "UNICHEMLAB": {
     "totalVisits": 1,
     "latestVisit": {
       "date": "17/12/2026",
-      "time": "10:25"
+      "time": "15:26"
+    }
+  },
+  "NINSYS": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "17/12/2026",
+      "time": "17:27"
+    }
+  },
+  "ANUHPHR": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "18/12/2026",
+      "time": "8:08"
+    }
+  },
+  "EIMCOELECO": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "18/12/2026",
+      "time": "9:29"
     }
   }
 }
