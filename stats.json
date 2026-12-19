@@ -91,10 +91,10 @@
     }
   },
   "TCS": {
-    "totalVisits": 5,
+    "totalVisits": 6,
     "latestVisit": {
-      "date": "30/09/2026",
-      "time": "11:56"
+      "date": "19/12/2026",
+      "time": "11:08"
     }
   },
   "BAJFINANCE": {
@@ -196,10 +196,10 @@
     }
   },
   "INFY": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "18/09/2026",
-      "time": "17:22"
+      "date": "19/12/2026",
+      "time": "11:08"
     }
   },
   "BANKINDIA": {
@@ -1337,10 +1337,10 @@
     }
   },
   "CCCL": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "10/08/2026",
-      "time": "17:57"
+      "date": "18/12/2026",
+      "time": "17:11"
     }
   },
   "HERANBA": {
@@ -2744,10 +2744,10 @@
     }
   },
   "BHAGYANGR": {
-    "totalVisits": 5,
+    "totalVisits": 6,
     "latestVisit": {
-      "date": "07/12/2026",
-      "time": "14:59"
+      "date": "18/12/2026",
+      "time": "13:01"
     }
   },
   "BPLPHARMA": {
@@ -4673,6 +4673,20 @@
     "latestVisit": {
       "date": "18/12/2026",
       "time": "9:29"
+    }
+  },
+  "ABSLAMC": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "18/12/2026",
+      "time": "14:35"
+    }
+  },
+  "SGMART": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "18/12/2026",
+      "time": "18:55"
     }
   }
 }
