@@ -294,10 +294,10 @@
     }
   },
   "GODIGIT": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "09/07/2026",
-      "time": "21:26"
+      "date": "20/12/2026",
+      "time": "15:29"
     }
   },
   "INDOTECH": {
@@ -763,10 +763,10 @@
     }
   },
   "TEAMLEASE": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "15/07/2026",
-      "time": "10:06"
+      "date": "20/12/2026",
+      "time": "18:16"
     }
   },
   "TURTLEMINT": {
@@ -903,10 +903,10 @@
     }
   },
   "MTARTECH": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "05/08/2026",
-      "time": "22:09"
+      "date": "20/12/2026",
+      "time": "15:29"
     }
   },
   "CPPLUS": {
@@ -2268,10 +2268,10 @@
     }
   },
   "METROBRAND": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "24/09/2026",
-      "time": "12:13"
+      "date": "20/12/2026",
+      "time": "15:29"
     }
   },
   "SUNDRMFAST": {
@@ -2597,10 +2597,10 @@
     }
   },
   "BODALCHEM": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "15/12/2026",
-      "time": "15:27"
+      "date": "20/12/2026",
+      "time": "18:32"
     }
   },
   "VTMLTD": {
@@ -2898,10 +2898,10 @@
     }
   },
   "HEXT": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "30/09/2026",
-      "time": "17:59"
+      "date": "20/12/2026",
+      "time": "21:38"
     }
   },
   "ZENSARTECH": {
@@ -3052,10 +3052,10 @@
     }
   },
   "CENTRALBK": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "01/10/2026",
-      "time": "21:34"
+      "date": "20/12/2026",
+      "time": "21:38"
     }
   },
   "CDSL": {
@@ -3955,10 +3955,10 @@
     }
   },
   "CROMPTON": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "15/12/2026",
-      "time": "21:22"
+      "date": "20/12/2026",
+      "time": "16:40"
     }
   },
   "JNPR": {
@@ -4676,10 +4676,10 @@
     }
   },
   "ABSLAMC": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "18/12/2026",
-      "time": "14:35"
+      "date": "21/12/2026",
+      "time": "9:41"
     }
   },
   "SGMART": {
@@ -4687,6 +4687,62 @@
     "latestVisit": {
       "date": "18/12/2026",
       "time": "18:55"
+    }
+  },
+  "EIHOTEL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "20/12/2026",
+      "time": "15:29"
+    }
+  },
+  "KPIL": {
+    "totalVisits": 2,
+    "latestVisit": {
+      "date": "20/12/2026",
+      "time": "21:36"
+    }
+  },
+  "EASEMYTRIP": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "20/12/2026",
+      "time": "16:38"
+    }
+  },
+  "ENCUBE": {
+    "totalVisits": 3,
+    "latestVisit": {
+      "date": "20/12/2026",
+      "time": "21:38"
+    }
+  },
+  "PRISMOYO": {
+    "totalVisits": 3,
+    "latestVisit": {
+      "date": "21/12/2026",
+      "time": "9:34"
+    }
+  },
+  "HEGAM": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "21/12/2026",
+      "time": "7:06"
+    }
+  },
+  "GODFRYPHLP": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "21/12/2026",
+      "time": "9:41"
+    }
+  },
+  "ATOMBERG": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "21/12/2026",
+      "time": "9:41"
     }
   }
 }
