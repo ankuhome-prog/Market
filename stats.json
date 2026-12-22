@@ -3724,10 +3724,10 @@
     }
   },
   "GROWW": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "08/12/2026",
-      "time": "9:51"
+      "date": "21/12/2026",
+      "time": "16:08"
     }
   },
   "FLUOROCHEM": {
@@ -4743,6 +4743,27 @@
     "latestVisit": {
       "date": "21/12/2026",
       "time": "9:41"
+    }
+  },
+  "UBL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "21/12/2026",
+      "time": "15:29"
+    }
+  },
+  "LALPATHLAB": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "21/12/2026",
+      "time": "15:29"
+    }
+  },
+  "CAPITALSFB": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "21/12/2026",
+      "time": "19:00"
     }
   }
 }
