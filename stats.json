@@ -133,10 +133,10 @@
     }
   },
   "LT": {
-    "totalVisits": 3,
+    "totalVisits": 4,
     "latestVisit": {
-      "date": "18/09/2026",
-      "time": "17:22"
+      "date": "22/12/2026",
+      "time": "16:54"
     }
   },
   "ATHERENERG": {
@@ -1750,10 +1750,10 @@
     }
   },
   "S&SPOWER": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "25/08/2026",
-      "time": "14:47"
+      "date": "23/12/2026",
+      "time": "10:04"
     }
   },
   "KRONOX": {
@@ -1799,10 +1799,10 @@
     }
   },
   "DENORA": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "26/08/2026",
-      "time": "21:32"
+      "date": "23/12/2026",
+      "time": "10:05"
     }
   },
   "WSI": {
@@ -1883,10 +1883,10 @@
     }
   },
   "HINDUNILVR": {
-    "totalVisits": 3,
+    "totalVisits": 4,
     "latestVisit": {
-      "date": "15/12/2026",
-      "time": "20:16"
+      "date": "22/12/2026",
+      "time": "16:54"
     }
   },
   "SUNPHARMA": {
@@ -2226,10 +2226,10 @@
     }
   },
   "CUBEXTUB": {
-    "totalVisits": 1,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "22/09/2026",
-      "time": "13:20"
+      "date": "22/12/2026",
+      "time": "20:35"
     }
   },
   "VMM": {
@@ -3192,10 +3192,10 @@
     }
   },
   "SCHAEFFLER": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "02/10/2026",
-      "time": "21:08"
+      "date": "23/12/2026",
+      "time": "9:14"
     }
   },
   "NATIONALUM": {
@@ -3647,10 +3647,10 @@
     }
   },
   "RHL": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "12/11/2026",
-      "time": "18:28"
+      "date": "23/12/2026",
+      "time": "9:53"
     }
   },
   "PARASHLTH": {
@@ -4764,6 +4764,356 @@
     "latestVisit": {
       "date": "21/12/2026",
       "time": "19:00"
+    }
+  },
+  "VADILALIND": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "22/12/2026",
+      "time": "15:59"
+    }
+  },
+  "SPECTRUM": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "22/12/2026",
+      "time": "18:10"
+    }
+  },
+  "SWISSMLTRY": {
+    "totalVisits": 2,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "SAPPL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "AVONMORE": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "ZODIAC": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "DPWIRES": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "VERTOZ": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "ORIENTPPR": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "QMSMEDI": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "SAB": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "CHEMBOND": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "9:53"
+    }
+  },
+  "REMSONSIND": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:00"
+    }
+  },
+  "KCPSUGIND": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:00"
+    }
+  },
+  "SCANSTL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:00"
+    }
+  },
+  "UCAL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:00"
+    }
+  },
+  "RUCHIRA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:00"
+    }
+  },
+  "VPRPL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:00"
+    }
+  },
+  "GVKPIL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:01"
+    }
+  },
+  "VNL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:01"
+    }
+  },
+  "OILCOUNTUB": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:01"
+    }
+  },
+  "VIJSOLX": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:01"
+    }
+  },
+  "CINELINE": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:01"
+    }
+  },
+  "INDOTHAI": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:01"
+    }
+  },
+  "ESSARSHPNG": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:02"
+    }
+  },
+  "DREAMFOLKS": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:02"
+    }
+  },
+  "GINNIFILA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:02"
+    }
+  },
+  "KMSUGAR": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "DAVANGERE": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "APOLSINHOT": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "TERASOFT": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "MUTHOOTCAP": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "AMBALALSA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "CPEDU": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "VARDHACRLC": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "ALMONDZ": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "PPAP": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "TOLINS": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:03"
+    }
+  },
+  "SAHYADRI": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:04"
+    }
+  },
+  "TREJHARA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:04"
+    }
+  },
+  "GULFPETRO": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:04"
+    }
+  },
+  "SPELS": {
+    "totalVisits": 2,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:04"
+    }
+  },
+  "DCMNVL": {
+    "totalVisits": 2,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:04"
+    }
+  },
+  "MLKFOOD": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:04"
+    }
+  },
+  "TAMBOLIIN": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:04"
+    }
+  },
+  "KRITINUT": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:04"
+    }
+  },
+  "NILASPACES": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:05"
+    }
+  },
+  "NIMBSPROJ": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:05"
+    }
+  },
+  "ABMKNO": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:05"
+    }
+  },
+  "ABCIND": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "10:05"
     }
   }
 }
