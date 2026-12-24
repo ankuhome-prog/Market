@@ -5115,5 +5115,26 @@
       "date": "23/12/2026",
       "time": "10:05"
     }
+  },
+  "ZETWERK": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "17:51"
+    }
+  },
+  "SEJALLTD": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "23/12/2026",
+      "time": "17:53"
+    }
+  },
+  "MRF": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "24/12/2026",
+      "time": "8:15"
+    }
   }
 }
