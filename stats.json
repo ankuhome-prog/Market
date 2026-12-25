@@ -1890,10 +1890,10 @@
     }
   },
   "SUNPHARMA": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "18/09/2026",
-      "time": "17:22"
+      "date": "24/12/2026",
+      "time": "17:32"
     }
   },
   "MARUTI": {
@@ -3507,10 +3507,10 @@
     }
   },
   "JSWDULUX": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "30/10/2026",
-      "time": "9:47"
+      "date": "24/12/2026",
+      "time": "17:29"
     }
   },
   "KMEW": {
@@ -5135,6 +5135,41 @@
     "latestVisit": {
       "date": "24/12/2026",
       "time": "8:15"
+    }
+  },
+  "WALCHANNAG": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "24/12/2026",
+      "time": "13:54"
+    }
+  },
+  "GLOBAL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "24/12/2026",
+      "time": "17:30"
+    }
+  },
+  "PWL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "24/12/2026",
+      "time": "17:30"
+    }
+  },
+  "IIFL": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "25/12/2026",
+      "time": "7:34"
+    }
+  },
+  "SANSERA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "25/12/2026",
+      "time": "7:34"
     }
   }
 }
