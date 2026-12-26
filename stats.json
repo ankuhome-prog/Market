@@ -3276,10 +3276,10 @@
     }
   },
   "STALLION": {
-    "totalVisits": 2,
+    "totalVisits": 3,
     "latestVisit": {
-      "date": "05/10/2026",
-      "time": "22:27"
+      "date": "25/12/2026",
+      "time": "17:34"
     }
   },
   "MODISONLTD": {
@@ -4655,10 +4655,10 @@
     }
   },
   "NINSYS": {
-    "totalVisits": 1,
+    "totalVisits": 2,
     "latestVisit": {
-      "date": "17/12/2026",
-      "time": "17:27"
+      "date": "25/12/2026",
+      "time": "17:31"
     }
   },
   "ANUHPHR": {
@@ -5170,6 +5170,27 @@
     "latestVisit": {
       "date": "25/12/2026",
       "time": "7:34"
+    }
+  },
+  "GCSL": {
+    "totalVisits": 3,
+    "latestVisit": {
+      "date": "25/12/2026",
+      "time": "17:34"
+    }
+  },
+  "BLUSPRING": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "25/12/2026",
+      "time": "17:34"
+    }
+  },
+  "POKARNA": {
+    "totalVisits": 1,
+    "latestVisit": {
+      "date": "25/12/2026",
+      "time": "17:34"
     }
   }
 }
